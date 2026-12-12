@@ -27,8 +27,14 @@
 適用於 Steam Windows 版。此頁提供專案介紹與實機預覽，以下步驟需搭配另行取得的整合補丁 ZIP。
 
 1. 關閉遊戲。在 Steam 遊戲庫右鍵點選《Meltdown Crew》，選擇「管理」→「瀏覽本機檔案」。
-2. 若有安裝先前版本，先移出舊版中文補丁。將新版 ZIP 內同名的 `.pak`、`.utoc` 和 `.ucas` 補丁檔一併放入 `MeltdownCrew\Content\Paks`。請保留原版主封包。
-3. 啟動遊戲，從暫停選單選擇「變更語言」→「繁體中文」。
+2. 首次換用固定檔名時，先移出舊版的 `MeltdownCrew-Windows_20_P.pak`、`.utoc` 和 `.ucas`。保留原版主封包。
+3. 將 `MeltdownCrew-zhTW.zip` 解壓縮，把下列三個檔案放入 `MeltdownCrew\Content\Paks`。之後更新時，關閉遊戲並直接覆蓋這三個同名檔案。
+
+   - `MeltdownCrew-Windows_zhTW_P.pak`
+   - `MeltdownCrew-Windows_zhTW_P.utoc`
+   - `MeltdownCrew-Windows_zhTW_P.ucas`
+
+4. 啟動遊戲，從暫停選單選擇「變更語言」→「繁體中文」。
 
 要移除補丁，請先切換回遊戲原有的語言，關閉遊戲後移除上述三個補丁檔。
 
